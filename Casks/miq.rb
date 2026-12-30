@@ -1,6 +1,6 @@
 cask "miq" do
-  version "1.8.0"
-  sha256 "e6f458ea235702b86907fb88733ca37b0cf55e84ad2f001fb0eb5f3bebb5ba99"
+  version "1.8.1"
+  sha256 "44a78bac7a36588f67138bc33fe35e29e905ff52bc9de6d717ae9938cc95102a"
 
   url "https://github.com/marcoduering/MIQ/releases/download/v#{version}/MIQ.app.zip"
   name "MIQ"
